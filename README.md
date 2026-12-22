@@ -4,7 +4,7 @@ description: 같은 아이디어를 GitHub Copilot으로 두 가지 방식으로
 
 # Github-Copilot Lab: Team Harness
 
-[![CI](https://github.com/daeungo1/sk-ax-githubcopilot/actions/workflows/ci.yml/badge.svg)](https://github.com/daeungo1/sk-ax-githubcopilot/actions/workflows/ci.yml)
+[![CI](https://github.com/hijigoo/sk-ax-githubcopilot/actions/workflows/ci.yml/badge.svg)](https://github.com/hijigoo/sk-ax-githubcopilot/actions/workflows/ci.yml)
 
 > **같은 아이디어, 두 가지 빌드. 내 일에 맞는 Copilot 활용법을 찾아보세요.**
 
