@@ -129,10 +129,15 @@ Model만 바꾼 실측(같은 기능 4/4를 약 1/10 비용)은 [model compariso
 | Hook | `preToolUse`, `postToolUse` | 미승인 package(chart library, pandas 등), 다른 generator, 팀 소유 파일 편집 차단, 편집 직후 검사 |
 | Instructions | starter의 `.github/instructions/*.instructions.md` | backend, frontend 경로별 지속 규칙 |
 
-Team Profile: React 19 + Vite 8 + TypeScript 6 strict, Python 3.12 + FastAPI + SQLAlchemy 2 +
-SQLite, Node.js 24 LTS, Web 5173 / API 8000, `{"error": {"code", "message"}}`, Contoso design token
-(light/dark), overview-first 화면 골격, CSV 원천 데이터는 `app.ingest.read_csv`로 검증 후 적재,
-briefing 문장과 조치 목록은 server가 `app.insights` 규칙으로 계산(LLM 없음, 문장까지 테스트).
+Team Profile의 주요 기준은 다음과 같습니다.
+
+* **Stack:** React 19 + Vite 8 + TypeScript 6 strict, Python 3.12 + FastAPI + SQLAlchemy 2 + SQLite
+* **Runtime과 port:** Node.js 24 LTS, Web 5173 / API 8000
+* **API 오류 형식:** `{"error": {"code", "message"}}`
+* **UI:** Contoso design token (light/dark), overview-first 화면 골격
+* **데이터와 briefing:** CSV 원천 데이터는 `app.ingest.read_csv`로 검증 후 적재합니다. Briefing 문장과
+  조치 목록은 server가 `app.insights` 규칙으로 계산합니다 (LLM 없음, 문장까지 테스트).
+
 자세한 내용은 [plugin README](plugins/team-web-standards/README.md)와 [concepts](docs/concepts.md)를 보세요.
 
 ## 우리 팀 버전으로 바꾸기
